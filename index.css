@@ -1,0 +1,119 @@
+html, body {
+    margin: 0;
+}
+
+body {
+    font-family: Inter;
+}
+
+.container {
+    margin: 45px 40px;
+}
+
+header {
+    background: linear-gradient(135deg, #F55A5A 0%, #FF7B7B 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 70px;
+    padding: 0 20px;
+    box-shadow: 0 4px 12px rgba(245, 90, 90, 0.3);
+}
+
+header > img {
+    width: 28px;
+    margin-right: 7px;
+    filter: drop-shadow(0 2px 4px rgba(255,255,255,0.3));
+}
+
+header > h1 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+article.journal-entry {
+    display: flex;
+    /* background: whitesmoke; */
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 36px;
+    transition: transform 0.2s ease , box-shadow 0.2s ease ;
+}
+article.journal-entry:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+article.journal-entry .marker {
+    width: 7px;
+    margin-right: 4px;
+}
+
+article.journal-entry .main-image-container {
+    width: 140px;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 8px;
+    flex-shrink: 0;
+    margin-right: 19px;
+    border: 2px solid #e9ecef;
+    transition: transform 0.2s ease;
+}
+article.journal-entry .main-image-container:hover{
+    transform: scale(1.05);
+}
+
+article.journal-entry .main-image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.info-container span.country {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    margin-right: 12px;
+    font-weight: 600;
+    color: #F55A5A;
+    letter-spacing: 0.5px;
+}
+
+.info-container a {
+    color: #2B283A;
+    font-size: 0.7rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.info-container a:hover {
+    text-decoration: underline;
+}
+
+.info-container a:visited {
+    color: #918E9B;
+}
+
+.info-container h2.entry-title {
+    margin-top: 7px;
+    margin-bottom: 17px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2B283A;
+}
+
+.info-container p.trip-dates {
+    font-weight: bold;
+}
+
+.info-container p.entry-text {
+    line-height: 1.5;
+    font-size: 0.8rem;
+    display: -webkit-box;
+    /* -webkit-line-clamp: 3; */
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+}
